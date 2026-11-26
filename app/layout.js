@@ -2,6 +2,7 @@ import { Archivo, Instrument_Serif, Yellowtail } from "next/font/google";
 import "./globals.css";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import OjdznCredit from "../components/OjdznCredit";
 
 const archivo = Archivo({
   subsets: ["latin"],
@@ -46,6 +47,7 @@ export default function RootLayout({ children }) {
         <Nav />
         <main>{children}</main>
         <Footer />
+        <OjdznCredit from="zonastrings" />
       </body>
     </html>
   );
